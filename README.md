@@ -8,11 +8,13 @@ Upload a file of numbers, find out which ones are registered on WhatsApp, and do
 - **Get an API key:** https://walookup.com/register?utm_source=github&utm_medium=referral&utm_campaign=walookup_whatsapp-bulk-registration-api
 - **Pricing:** https://walookup.com/pricing
 
+A file can contain 1–500,000 numbers. The 500-entry billing minimum applies only to tasks with billable results. Preserve an empty CSV value as unknown.
+
 ## Products in this repository
 
 | Product | Code | How it runs | Input | Product page |
 |---|---|---|---|---|
-| WhatsApp Bulk Registration Check | `ws_batch` | Bulk file task | phone number (E.164) | https://walookup.com/products/ws_batch |
+| WhatsApp Bulk Registration Check | `ws_batch` | Bulk file task | phone number (E.164) | https://walookup.com/products/ws |
 
 ## WhatsApp Bulk Registration Check (`ws_batch`)
 
@@ -94,7 +96,7 @@ curl "https://api.walookup.com/api/v1/bulk-tasks/TASK_ID" \
 
 | Column | Example | Description |
 |---|---|---|
-| `identifier` | 12345678900 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 12345678900). |
+| `identifier` | 12135550164 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 12135550164). |
 | `registered` | true | Whether the number is registered on WhatsApp: true or false. |
 
 ## Limits, timeouts and errors
@@ -157,4 +159,4 @@ Process only identifiers you are authorized to check and follow applicable priva
 
 ---
 
-*Last reviewed: 2026-11-30 · Maintained by WA Lookup.*
+*Last reviewed: 2026-12-14 · Maintained by WA Lookup.*

@@ -31,7 +31,7 @@
       "name": "WhatsApp Bulk Registration Check",
       "mode": "bulk",
       "input": "phone",
-      "landing_page": "https://walookup.com/products/ws_batch",
+      "landing_page": "https://walookup.com/products/ws",
       "fields": [
         "identifier",
         "registered"
@@ -46,5 +46,5 @@
   ],
   "pricing_url": "https://walookup.com/pricing",
   "license": "MIT",
-  "last_reviewed": "2026-11-30"
+  "last_reviewed": "2026-12-14"
 }
